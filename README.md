@@ -1,10 +1,14 @@
-# 开拓者 • 欢愉 Grub主题
+中文 | [English](README_en_US.md) | [日本語](README_ja_JP.md)
+
+# 开拓者_欢愉 Grub主题
 
 ## 主题预览
 
-| 星 • 欢愉 | 穹 • 欢愉 |
+| 星_欢愉 | 穹_欢愉 |
 |-----------|-----------|
-| ![Stella](./preview/Stella.png) |  ![Caelus](./preview/Caelus.png) |
+| ![Stella](./preview/Stella_en.png) | ![Caelus](./preview/Caelus_en.png) |
+
+其他语言预览转到preview文件夹
 
 ## 安装方式
 ```
@@ -18,4 +22,5 @@
 
 ## ToDo
 
-- 添加中文、日文版本主题和README
+- 补充安装与卸载说明
+- 添加更多角色或语言主题

@@ -55,7 +55,7 @@ while true; do
     esac
 done
 
-THEME_NAME="${character} • Elation_${language}"
+THEME_NAME="${character}_Elation_${language}"
 
 # 4. Fetch theme from repository
 echo "Fetching theme from repository..."
