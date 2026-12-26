@@ -59,7 +59,7 @@ THEME_NAME="${character}_Elation_${language}"
 
 # 4. Fetch theme from repository
 echo "Fetching theme from repository..."
-git clone --depth 1 "$REPO_URL" "$TMP_DIR/repo" >/dev/null 2>&1
+git clone --depth 1 "$REPO_URL" "$TMP_DIR/repo"
 
 THEME_SRC="$TMP_DIR/repo/assets/$THEME_NAME"
 if [ ! -d "$THEME_SRC" ]; then
